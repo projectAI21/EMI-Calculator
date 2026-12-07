@@ -10,7 +10,7 @@ export default function App() {
       <EmiCalculator />
       <footer className="page__foot">
         Results are estimates based on a reducing-balance loan. Your lender's
-        final figures may differ slightly.
+        final figures may differ slightly. © 2026 Senthil Kumar. All Rights Reserved.
       </footer>
     </main>
   );
